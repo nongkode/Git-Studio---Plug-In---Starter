@@ -1,5 +1,7 @@
 # Git Starter — notes for Claude Code
 
+- Read [project.md](project.md) before touching issues. Do not edit it; it comes from the template.
+
 VS Code extension `nongkode.git-starter`: adds **New Repo** and **Clone**
 buttons to the empty ("no repository") Changes view of GitStudio, using the
 `gitstudio.actions` extension point of the GitStudio fork
